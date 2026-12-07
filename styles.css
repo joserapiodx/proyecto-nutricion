@@ -1,0 +1,429 @@
+
+/* CONFIGURACIÓN GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #FFFFFF;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+:root {
+    --black: #080808;
+    --dark: #141414;
+    --orange: #FF7900;
+    --yellow: #FFC400;
+    --white: #FFFFFF;
+    --gray: #A5A5A5;
+}
+
+/* ENCABEZADO */
+
+.header {
+    min-height: 76px;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #292929;
+    background: #080808;
+}
+
+.logo {
+    width: 145px;
+    height: auto;
+    object-fit: contain;
+}
+
+.header-label {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--orange);
+}
+
+/* PORTADA */
+
+.hero {
+    min-height: 570px;
+    padding: 75px 24px 30px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 50% 40%,
+        #39200B 0%, #15100B 35%, #080808 75%);
+}
+
+.hero-lightning {
+    position: absolute;
+    width: 180px;
+    height: 300px;
+    top: 5px;
+    right: -65px;
+    background: var(--orange);
+    opacity: 0.13;
+    clip-path: polygon(65% 0, 100% 0, 48% 45%,
+                       83% 45%, 0 100%, 30% 55%,
+                       0 55%);
+    pointer-events: none;
+}
+
+.eyebrow {
+    color: var(--yellow);
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: 800;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(55px, 15vw, 85px);
+    font-weight: 1000;
+    font-style: italic;
+    line-height: 0.85;
+    letter-spacing: -5px;
+    text-shadow: 3px 4px 0 #383838;
+    z-index: 1;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--orange);
+    text-shadow: 3px 4px 0 #713500;
+}
+
+.hero-line {
+    width: 75px;
+    height: 5px;
+    margin: 27px auto 18px;
+    background: linear-gradient(90deg,
+        var(--orange), var(--yellow));
+    transform: skewX(-25deg);
+}
+
+.hero-subtitle {
+    font-weight: 900;
+    letter-spacing: 5px;
+    font-size: 14px;
+}
+
+.hero-description {
+    color: var(--gray);
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.main-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    width: 100%;
+    max-width: 300px;
+    min-height: 54px;
+    margin-top: 38px;
+    background: linear-gradient(100deg,
+        var(--orange), var(--yellow));
+    color: #080808;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    border-radius: 5px;
+    transition: transform 0.2s;
+}
+
+.main-button:active {
+    transform: scale(0.97);
+}
+
+.main-button span {
+    font-size: 20px;
+}
+
+.hero-footer {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-top: 65px;
+    color: #777;
+    font-size: 8px;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.footer-dot {
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--orange);
+}
+
+/* SECCIONES */
+
+.section {
+    padding: 75px 22px;
+    border-top: 1px solid #242424;
+}
+
+.section-number {
+    color: var(--orange);
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.section h2 {
+    margin-top: 22px;
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 1.1;
+    font-style: italic;
+}
+
+.section h2 span {
+    display: block;
+    color: var(--orange);
+}
+
+.section-description {
+    margin-top: 20px;
+    color: var(--gray);
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+/* TARJETA DEL PRODUCTO */
+
+.feature-card {
+    margin-top: 35px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: linear-gradient(120deg,
+        #24201A, #151515);
+    border-left: 4px solid var(--orange);
+    border-radius: 8px;
+}
+
+.feature-icon {
+    font-size: 35px;
+    color: var(--yellow);
+}
+
+.feature-card h3 {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
+
+.feature-card p {
+    font-size: 12px;
+    color: var(--gray);
+    line-height: 1.5;
+}
+
+/* INGREDIENTES */
+
+.ingredients-section {
+    background: #101010;
+}
+
+.ingredient-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.ingredient-card {
+    min-height: 190px;
+    padding: 17px 13px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border-radius: 8px;
+    border: 1px solid #383838;
+    background: linear-gradient(145deg,
+        #292018, #111111);
+}
+
+.ingredient-card.ginger {
+    background: linear-gradient(145deg,
+        #282018, #111111);
+}
+
+.ingredient-symbol {
+    color: var(--yellow);
+    font-size: 42px;
+    margin-bottom: auto;
+}
+
+.ingredient-card h3 {
+    font-size: 13px;
+    font-style: italic;
+    margin-bottom: 8px;
+    color: var(--orange);
+}
+
+.ingredient-card p {
+    color: var(--gray);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+/* NUTRICIÓN */
+
+.nutrition-section {
+    background: #080808;
+}
+
+.nutrition-card {
+    margin-top: 30px;
+    padding: 20px;
+    background: #F5F5F5;
+    color: #111111;
+    border-radius: 8px;
+}
+
+.nutrition-header {
+    padding-bottom: 15px;
+    border-bottom: 3px solid #111;
+}
+
+.nutrition-header h3 {
+    font-size: 16px;
+    font-weight: 1000;
+}
+
+.nutrition-header span {
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.nutrition-placeholder {
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+}
+
+.nutrition-placeholder span {
+    font-size: 35px;
+    font-weight: bold;
+    color: var(--orange);
+}
+
+.nutrition-placeholder p {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nutrition-placeholder small {
+    color: #777;
+    font-size: 11px;
+}
+
+/* CIERRE */
+
+.final-section {
+    padding: 75px 20px;
+    text-align: center;
+    background: radial-gradient(circle,
+        #35200C, #080808 75%);
+}
+
+.final-bolt {
+    color: var(--yellow);
+    font-size: 55px;
+}
+
+.final-section h2 {
+    font-size: 36px;
+    font-weight: 1000;
+    font-style: italic;
+}
+
+.final-section h2 span {
+    color: var(--orange);
+}
+
+.final-section p {
+    margin-top: 15px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: var(--gray);
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    padding: 22px;
+    text-align: center;
+    border-top: 1px solid #292929;
+    color: #666;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* PANTALLAS GRANDES */
+
+@media (min-width: 768px) {
+
+    .header {
+        padding: 15px 8%;
+    }
+
+    .logo {
+        width: 190px;
+    }
+
+    .hero {
+        min-height: 680px;
+    }
+
+    .hero h1 {
+        font-size: 110px;
+    }
+
+    .section {
+        padding: 100px max(10%, calc((100% - 900px) / 2));
+    }
+
+    .section h2 {
+        font-size: 48px;
+    }
+
+    .ingredient-grid {
+        gap: 25px;
+    }
+
+    .ingredient-card {
+        min-height: 250px;
+        padding: 25px;
+    }
+
+    .nutrition-card {
+        padding: 35px;
+    }
+}
