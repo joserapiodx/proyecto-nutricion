@@ -11,6 +11,13 @@
     <title>TANGER VOLT | Gel Deportivo</title>
 
     <link rel="stylesheet" href="styles.css">
+
+    <!-- LIBRERÍA PARA EL MODELO 3D -->
+    <script
+        type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js">
+    </script>
+
 </head>
 
 <body>
@@ -37,8 +44,15 @@
 
             <div class="hero-line"></div>
 
-            <p class="hero-subtitle">GEL DEPORTIVO</p>
-            <p class="hero-description">Mandarina + Jengibre</p>
+            <!-- NUEVO ESLOGAN -->
+            <p class="hero-subtitle">
+                El punch de potasio,<br>
+                para deportistas
+            </p>
+
+            <p class="hero-description">
+                Mandarina + Jengibre
+            </p>
 
             <a href="#producto" class="main-button">
                 DESCUBRE EL PRODUCTO
@@ -71,12 +85,71 @@
                 elaborado a base de mandarina y jengibre.
             </p>
 
+
+            <!-- VISOR INTERACTIVO 3D -->
+            <div class="model-card">
+
+                <div class="model-header">
+
+                    <div class="model-badge">
+                        <span class="model-status"></span>
+                        MODELO INTERACTIVO
+                    </div>
+
+                    <span class="model-degrees">360°</span>
+
+                </div>
+
+                <model-viewer
+                    class="product-model"
+                    src="assets/tanger-volt.glb"
+                    alt="Modelo tridimensional del empaque TANGER VOLT"
+                    camera-controls
+                    auto-rotate
+                    auto-rotate-delay="1500"
+                    rotation-per-second="18deg"
+                    touch-action="pan-y"
+                    camera-orbit="15deg 85deg 105%"
+                    field-of-view="30deg"
+                    shadow-intensity="0.7"
+                    shadow-softness="1"
+                    exposure="1"
+                    loading="lazy"
+                    interaction-prompt="none"
+                    disable-pan
+                >
+                </model-viewer>
+
+                <div class="model-instructions">
+
+                    <div class="interaction-item">
+                        <span class="interaction-icon">↻</span>
+                        <span>Desliza para girar</span>
+                    </div>
+
+                    <div class="interaction-item">
+                        <span class="interaction-icon">⊕</span>
+                        <span>Pellizca para acercar</span>
+                    </div>
+
+                </div>
+
+                <div class="model-caption">
+                    TANGER VOLT
+                    <span>GEL DEPORTIVO · 70 g</span>
+                </div>
+
+            </div>
+
+
+            <!-- TARJETA DEL PRODUCTO -->
             <div class="feature-card">
 
                 <div class="feature-icon">⚡</div>
 
                 <div>
                     <h3>TANGER VOLT</h3>
+
                     <p>
                         Mandarina y jengibre en una
                         propuesta deportiva.
@@ -137,6 +210,7 @@
 
             <div class="ingredient-grid">
 
+                <!-- MANDARINA -->
                 <article class="ingredient-card mandarin">
 
                     <img
@@ -153,6 +227,7 @@
                 </article>
 
 
+                <!-- JENGIBRE -->
                 <article class="ingredient-card ginger">
 
                     <img
@@ -169,6 +244,7 @@
                 </article>
 
 
+                <!-- MALTODEXTRINA -->
                 <article class="ingredient-card maltodextrin">
 
                     <div class="ingredient-symbol">⚡</div>
@@ -180,6 +256,7 @@
                 </article>
 
 
+                <!-- CITRATO DE POTASIO -->
                 <article class="ingredient-card potassium">
 
                     <div class="ingredient-symbol">K⁺</div>
@@ -191,6 +268,7 @@
                 </article>
 
 
+                <!-- PECTINA -->
                 <article class="ingredient-card pectin">
 
                     <div class="ingredient-symbol">✦</div>
@@ -209,7 +287,9 @@
         <!-- 05. INFORMACIÓN NUTRIMENTAL -->
         <section class="section nutrition-section" id="nutricion">
 
-            <span class="section-number">04 / INFORMACIÓN NUTRIMENTAL</span>
+            <span class="section-number">
+                04 / INFORMACIÓN NUTRIMENTAL
+            </span>
 
             <h2>
                 LO QUE HAY
