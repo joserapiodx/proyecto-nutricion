@@ -405,6 +405,24 @@ a {
     background: linear-gradient(145deg, #302018, #111111);
 }
 
+/* Imágenes de mandarina y jengibre */
+
+.ingredient-image {
+    width: 76px;
+    height: 76px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+    object-position: center;
+
+    margin-bottom: auto;
+
+    filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.35));
+}
+
+/* Símbolos de los demás ingredientes */
+
 .ingredient-symbol {
     color: var(--yellow);
     font-size: 42px;
@@ -428,133 +446,49 @@ a {
 
 /* =====================================
    8. INFORMACIÓN NUTRIMENTAL
+   IMAGEN ORIGINAL SIN DEFORMACIONES
 ===================================== */
 
 .nutrition-section {
     background: #080808;
 }
 
-.nutrition-card {
+.nutrition-image-container {
     width: 100%;
-    margin-top: 30px;
+    max-width: 772px;
+
+    margin: 30px auto 0;
 
     background: #FFFFFF;
-    color: #111111;
-
-    border: 2px solid #111111;
-    border-radius: 3px;
     overflow: hidden;
 }
 
-/* Título de la tabla */
+.nutrition-image {
+    display: block;
 
-.nutrition-title {
-    padding: 15px 8px;
-
-    text-align: center;
-
-    font-size: clamp(17px, 5vw, 24px);
-    font-weight: 1000;
-    letter-spacing: -0.5px;
-
-    border-bottom: 9px solid #111111;
-}
-
-/* Tamaño de porción */
-
-.nutrition-serving {
-    padding: 12px 14px;
-
-    font-size: 13px;
-    line-height: 1.7;
-
-    border-bottom: 2px solid #111111;
-}
-
-.nutrition-serving strong {
-    font-weight: 800;
-}
-
-/* Tabla */
-
-.nutrition-table-wrapper {
     width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
+    height: auto;
+
+    max-width: 100%;
+
+    object-fit: contain;
+    object-position: center;
 }
 
-.nutrition-table {
-    width: 100%;
-    border-collapse: collapse;
-    table-layout: fixed;
+/* Adaptación para celulares */
 
-    font-size: 12px;
-    line-height: 1.45;
-}
+@media (max-width: 480px) {
 
-.nutrition-table th,
-.nutrition-table td {
-    padding: 10px 7px;
-    border: 1.5px solid #111111;
-    vertical-align: middle;
-    overflow-wrap: anywhere;
-}
+    .nutrition-image-container {
+        width: 100%;
+        margin-top: 25px;
+    }
 
-.nutrition-table th {
-    font-size: 13px;
-    font-weight: 900;
-    text-align: center;
-}
+    .nutrition-image {
+        width: 100%;
+        height: auto;
+    }
 
-.nutrition-table th:first-child,
-.nutrition-table td:first-child {
-    width: 57%;
-    text-align: left;
-}
-
-.nutrition-table th:nth-child(2),
-.nutrition-table td:nth-child(2),
-.nutrition-table th:nth-child(3),
-.nutrition-table td:nth-child(3) {
-    width: 21.5%;
-    text-align: center;
-}
-
-.nutrition-table tr:first-child th {
-    border-top: 0;
-}
-
-.nutrition-table .energy-row {
-    font-weight: 500;
-}
-
-.nutrition-table .energy-row td:first-child {
-    font-weight: 800;
-}
-
-.nutrition-table .sub-row td:first-child {
-    padding-left: 19px;
-}
-
-.nutrition-table .vnr-heading td {
-    font-weight: 900;
-    border-top: 2px solid #111111;
-}
-
-.nutrition-table .vnr-heading td:last-child {
-    text-align: center;
-}
-
-/* Nota inferior */
-
-.nutrition-footer {
-    padding: 12px;
-
-    border-top: 9px solid #111111;
-
-    font-size: 11px;
-    line-height: 1.6;
-    text-align: justify;
 }
 
 
@@ -776,6 +710,11 @@ footer {
         padding: 14px 10px;
     }
 
+    .ingredient-image {
+        width: 65px;
+        height: 65px;
+    }
+
     .ingredient-card h3 {
         font-size: 11px;
     }
@@ -784,37 +723,7 @@ footer {
         font-size: 10px;
     }
 
-    .nutrition-serving {
-        padding: 10px;
-        font-size: 12px;
-    }
-
-    .nutrition-table {
-        font-size: 11px;
-    }
-
-    .nutrition-table th,
-    .nutrition-table td {
-        padding: 8px 5px;
-    }
-
-    .nutrition-table th:first-child,
-    .nutrition-table td:first-child {
-        width: 54%;
-    }
-
-    .nutrition-table th:nth-child(2),
-    .nutrition-table td:nth-child(2),
-    .nutrition-table th:nth-child(3),
-    .nutrition-table td:nth-child(3) {
-        width: 23%;
-    }
-
-    .nutrition-footer {
-        font-size: 10px;
-    }
-
-    .nutrition-card {
+    .nutrition-image-container {
         margin-top: 25px;
     }
 
@@ -868,36 +777,14 @@ footer {
         padding: 22px;
     }
 
-    .nutrition-card {
-        padding: 0;
+    .ingredient-image {
+        width: 95px;
+        height: 95px;
     }
 
-    .nutrition-title {
-        font-size: 30px;
-        padding: 20px;
-    }
-
-    .nutrition-serving {
-        font-size: 16px;
-        padding: 16px 24px;
-    }
-
-    .nutrition-table {
-        font-size: 15px;
-    }
-
-    .nutrition-table th {
-        font-size: 16px;
-    }
-
-    .nutrition-table th,
-    .nutrition-table td {
-        padding: 13px 15px;
-    }
-
-    .nutrition-footer {
-        font-size: 13px;
-        padding: 18px;
+    .nutrition-image-container {
+        max-width: 772px;
+        margin-top: 35px;
     }
 
     .objective-card {
@@ -936,6 +823,10 @@ footer {
 
     .ingredient-grid {
         grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .nutrition-image-container {
+        max-width: 772px;
     }
 
 }
