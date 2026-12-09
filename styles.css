@@ -1,5 +1,16 @@
 
-/* CONFIGURACIÓN GENERAL */
+/* =====================================
+   1. CONFIGURACIÓN GENERAL
+===================================== */
+
+:root {
+    --black: #080808;
+    --dark: #141414;
+    --orange: #FF7900;
+    --yellow: #FFC400;
+    --white: #FFFFFF;
+    --gray: #A5A5A5;
+}
 
 * {
     margin: 0;
@@ -12,31 +23,36 @@ html {
 }
 
 body {
-    background: #080808;
-    color: #FFFFFF;
+    background: var(--black);
+    color: var(--white);
     font-family: Arial, Helvetica, sans-serif;
     overflow-x: hidden;
 }
 
-:root {
-    --black: #080808;
-    --dark: #141414;
-    --orange: #FF7900;
-    --yellow: #FFC400;
-    --white: #FFFFFF;
-    --gray: #A5A5A5;
+img {
+    max-width: 100%;
+    display: block;
 }
 
-/* ENCABEZADO */
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* =====================================
+   2. ENCABEZADO
+===================================== */
 
 .header {
     min-height: 76px;
     padding: 12px 20px;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
+
     border-bottom: 1px solid #292929;
-    background: #080808;
+    background: var(--black);
 }
 
 .logo {
@@ -52,34 +68,56 @@ body {
     color: var(--orange);
 }
 
-/* PORTADA */
+
+/* =====================================
+   3. PORTADA
+===================================== */
 
 .hero {
     min-height: 570px;
     padding: 75px 24px 30px;
+
     position: relative;
+
     display: flex;
     flex-direction: column;
     align-items: center;
-    text-align: center;
     justify-content: center;
+
+    text-align: center;
     overflow: hidden;
+
     background:
-        radial-gradient(ellipse at 50% 40%,
-        #39200B 0%, #15100B 35%, #080808 75%);
+        radial-gradient(
+            ellipse at 50% 40%,
+            #39200B 0%,
+            #15100B 35%,
+            #080808 75%
+        );
 }
 
 .hero-lightning {
     position: absolute;
+
     width: 180px;
     height: 300px;
+
     top: 5px;
     right: -65px;
+
     background: var(--orange);
     opacity: 0.13;
-    clip-path: polygon(65% 0, 100% 0, 48% 45%,
-                       83% 45%, 0 100%, 30% 55%,
-                       0 55%);
+
+    clip-path: polygon(
+        65% 0,
+        100% 0,
+        48% 45%,
+        83% 45%,
+        0 100%,
+        30% 55%,
+        0 55%
+    );
+
     pointer-events: none;
 }
 
@@ -111,8 +149,13 @@ body {
     width: 75px;
     height: 5px;
     margin: 27px auto 18px;
-    background: linear-gradient(90deg,
-        var(--orange), var(--yellow));
+
+    background: linear-gradient(
+        90deg,
+        var(--orange),
+        var(--yellow)
+    );
+
     transform: skewX(-25deg);
 }
 
@@ -133,17 +176,26 @@ body {
     align-items: center;
     justify-content: center;
     gap: 18px;
+
     width: 100%;
     max-width: 300px;
     min-height: 54px;
+
     margin-top: 38px;
-    background: linear-gradient(100deg,
-        var(--orange), var(--yellow));
-    color: #080808;
+
+    background: linear-gradient(
+        100deg,
+        var(--orange),
+        var(--yellow)
+    );
+
+    color: var(--black);
     text-decoration: none;
+
     font-size: 12px;
     font-weight: 900;
     letter-spacing: 1px;
+
     border-radius: 5px;
     transition: transform 0.2s;
 }
@@ -159,8 +211,12 @@ body {
 .hero-footer {
     display: flex;
     align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 9px;
+
     margin-top: 65px;
+
     color: #777;
     font-size: 8px;
     letter-spacing: 1px;
@@ -174,7 +230,10 @@ body {
     background: var(--orange);
 }
 
-/* SECCIONES */
+
+/* =====================================
+   4. SECCIONES GENERALES
+===================================== */
 
 .section {
     padding: 75px 22px;
@@ -208,16 +267,25 @@ body {
     font-size: 14px;
 }
 
-/* TARJETA DEL PRODUCTO */
+
+/* =====================================
+   5. PRESENTACIÓN DEL PRODUCTO
+===================================== */
 
 .feature-card {
     margin-top: 35px;
     padding: 24px;
+
     display: flex;
     align-items: center;
     gap: 18px;
-    background: linear-gradient(120deg,
-        #24201A, #151515);
+
+    background: linear-gradient(
+        120deg,
+        #24201A,
+        #151515
+    );
+
     border-left: 4px solid var(--orange);
     border-radius: 8px;
 }
@@ -225,6 +293,7 @@ body {
 .feature-icon {
     font-size: 35px;
     color: var(--yellow);
+    flex-shrink: 0;
 }
 
 .feature-card h3 {
@@ -238,7 +307,57 @@ body {
     line-height: 1.5;
 }
 
-/* INGREDIENTES */
+
+/* =====================================
+   6. OBJETIVO
+===================================== */
+
+.objective-section {
+    background: #111111;
+}
+
+.objective-card {
+    position: relative;
+    margin-top: 30px;
+    padding: 25px 20px;
+
+    background: linear-gradient(
+        145deg,
+        #242018,
+        #151515
+    );
+
+    border: 1px solid #49331C;
+    border-left: 4px solid var(--orange);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.objective-icon {
+    font-size: 35px;
+    color: var(--yellow);
+    margin-bottom: 15px;
+}
+
+.objective-card h3 {
+    color: var(--orange);
+    font-size: 15px;
+    font-weight: 900;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.objective-card p {
+    color: #D0D0D0;
+    font-size: 14px;
+    line-height: 1.8;
+    text-align: left;
+}
+
+
+/* =====================================
+   7. INGREDIENTES
+===================================== */
 
 .ingredients-section {
     background: #101010;
@@ -246,26 +365,44 @@ body {
 
 .ingredient-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 12px;
     margin-top: 30px;
 }
 
 .ingredient-card {
+    min-width: 0;
     min-height: 190px;
     padding: 17px 13px;
+
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
+
     border-radius: 8px;
     border: 1px solid #383838;
-    background: linear-gradient(145deg,
-        #292018, #111111);
+
+    background: linear-gradient(
+        145deg,
+        #292018,
+        #111111
+    );
 }
 
 .ingredient-card.ginger {
-    background: linear-gradient(145deg,
-        #282018, #111111);
+    background: linear-gradient(145deg, #282018, #111111);
+}
+
+.ingredient-card.maltodextrin {
+    background: linear-gradient(145deg, #302314, #111111);
+}
+
+.ingredient-card.potassium {
+    background: linear-gradient(145deg, #28251A, #111111);
+}
+
+.ingredient-card.pectin {
+    background: linear-gradient(145deg, #302018, #111111);
 }
 
 .ingredient-symbol {
@@ -279,6 +416,7 @@ body {
     font-style: italic;
     margin-bottom: 8px;
     color: var(--orange);
+    overflow-wrap: anywhere;
 }
 
 .ingredient-card p {
@@ -287,69 +425,262 @@ body {
     line-height: 1.5;
 }
 
-/* NUTRICIÓN */
+
+/* =====================================
+   8. INFORMACIÓN NUTRIMENTAL
+===================================== */
 
 .nutrition-section {
     background: #080808;
 }
 
 .nutrition-card {
+    width: 100%;
     margin-top: 30px;
-    padding: 20px;
-    background: #F5F5F5;
+
+    background: #FFFFFF;
     color: #111111;
-    border-radius: 8px;
+
+    border: 2px solid #111111;
+    border-radius: 3px;
+    overflow: hidden;
 }
 
-.nutrition-header {
-    padding-bottom: 15px;
-    border-bottom: 3px solid #111;
-}
+/* Título de la tabla */
 
-.nutrition-header h3 {
-    font-size: 16px;
-    font-weight: 1000;
-}
+.nutrition-title {
+    padding: 15px 8px;
 
-.nutrition-header span {
-    display: block;
-    font-size: 10px;
-    margin-top: 5px;
-}
-
-.nutrition-placeholder {
-    min-height: 170px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
     text-align: center;
-    gap: 10px;
+
+    font-size: clamp(17px, 5vw, 24px);
+    font-weight: 1000;
+    letter-spacing: -0.5px;
+
+    border-bottom: 9px solid #111111;
 }
 
-.nutrition-placeholder span {
-    font-size: 35px;
-    font-weight: bold;
-    color: var(--orange);
+/* Tamaño de porción */
+
+.nutrition-serving {
+    padding: 12px 14px;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    border-bottom: 2px solid #111111;
 }
 
-.nutrition-placeholder p {
-    font-size: 14px;
-    font-weight: bold;
+.nutrition-serving strong {
+    font-weight: 800;
 }
 
-.nutrition-placeholder small {
-    color: #777;
+/* Tabla */
+
+.nutrition-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.nutrition-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.nutrition-table th,
+.nutrition-table td {
+    padding: 10px 7px;
+    border: 1.5px solid #111111;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.nutrition-table th {
+    font-size: 13px;
+    font-weight: 900;
+    text-align: center;
+}
+
+.nutrition-table th:first-child,
+.nutrition-table td:first-child {
+    width: 57%;
+    text-align: left;
+}
+
+.nutrition-table th:nth-child(2),
+.nutrition-table td:nth-child(2),
+.nutrition-table th:nth-child(3),
+.nutrition-table td:nth-child(3) {
+    width: 21.5%;
+    text-align: center;
+}
+
+.nutrition-table tr:first-child th {
+    border-top: 0;
+}
+
+.nutrition-table .energy-row {
+    font-weight: 500;
+}
+
+.nutrition-table .energy-row td:first-child {
+    font-weight: 800;
+}
+
+.nutrition-table .sub-row td:first-child {
+    padding-left: 19px;
+}
+
+.nutrition-table .vnr-heading td {
+    font-weight: 900;
+    border-top: 2px solid #111111;
+}
+
+.nutrition-table .vnr-heading td:last-child {
+    text-align: center;
+}
+
+/* Nota inferior */
+
+.nutrition-footer {
+    padding: 12px;
+
+    border-top: 9px solid #111111;
+
     font-size: 11px;
+    line-height: 1.6;
+    text-align: justify;
 }
 
-/* CIERRE */
+
+/* =====================================
+   9. INFORMACIÓN LEGAL
+===================================== */
+
+.legal-section {
+    background: #111111;
+}
+
+.legal-card {
+    margin-top: 30px;
+    padding: 26px 20px;
+
+    background: linear-gradient(
+        145deg,
+        #252018,
+        #141414
+    );
+
+    border: 1px solid #49331C;
+    border-top: 3px solid var(--orange);
+    border-radius: 9px;
+}
+
+.legal-icon {
+    color: var(--yellow);
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.legal-card h3 {
+    color: var(--orange);
+
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 1px;
+
+    line-height: 1.5;
+    margin-bottom: 14px;
+}
+
+.legal-names {
+    list-style: none;
+    padding: 0;
+}
+
+.legal-names li {
+    position: relative;
+
+    padding-left: 17px;
+    margin-bottom: 12px;
+
+    color: #E5E5E5;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.legal-names li::before {
+    content: "›";
+
+    position: absolute;
+    left: 0;
+
+    color: var(--yellow);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.legal-divider {
+    height: 1px;
+    background: #49331C;
+    margin: 23px 0;
+}
+
+.legal-address {
+    color: #E5E5E5;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.legal-phone {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    color: var(--yellow);
+    text-decoration: none;
+
+    font-size: 19px;
+    font-weight: 900;
+
+    padding: 12px 15px;
+
+    border: 1px solid #59401F;
+    border-radius: 6px;
+
+    background: #1C1914;
+
+    transition: background 0.2s;
+}
+
+.legal-phone:active {
+    background: #38260F;
+}
+
+.legal-phone span {
+    font-size: 22px;
+}
+
+
+/* =====================================
+   10. CIERRE
+===================================== */
 
 .final-section {
     padding: 75px 20px;
+
     text-align: center;
-    background: radial-gradient(circle,
-        #35200C, #080808 75%);
+
+    background: radial-gradient(
+        circle,
+        #35200C,
+        #080808 75%
+    );
 }
 
 .final-bolt {
@@ -369,24 +700,134 @@ body {
 
 .final-section p {
     margin-top: 15px;
+
     font-size: 10px;
     font-weight: bold;
     letter-spacing: 3px;
+
     color: var(--gray);
 }
 
-/* PIE DE PÁGINA */
+
+/* =====================================
+   11. PIE DE PÁGINA
+===================================== */
 
 footer {
     padding: 22px;
     text-align: center;
+
     border-top: 1px solid #292929;
-    color: #666;
+
+    color: #666666;
     font-size: 10px;
     letter-spacing: 2px;
 }
 
-/* PANTALLAS GRANDES */
+.footer-legal {
+    margin-top: 8px;
+    color: #444444;
+    font-size: 9px;
+}
+
+
+/* =====================================
+   12. CELULARES PEQUEÑOS
+===================================== */
+
+@media (max-width: 380px) {
+
+    .header {
+        padding: 12px 15px;
+    }
+
+    .logo {
+        width: 125px;
+    }
+
+    .hero {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+        letter-spacing: -4px;
+    }
+
+    .section {
+        padding: 65px 17px;
+    }
+
+    .section h2 {
+        font-size: 29px;
+    }
+
+    .objective-card {
+        padding: 22px 16px;
+    }
+
+    .ingredient-grid {
+        gap: 9px;
+    }
+
+    .ingredient-card {
+        min-height: 175px;
+        padding: 14px 10px;
+    }
+
+    .ingredient-card h3 {
+        font-size: 11px;
+    }
+
+    .ingredient-card p {
+        font-size: 10px;
+    }
+
+    .nutrition-serving {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .nutrition-table {
+        font-size: 11px;
+    }
+
+    .nutrition-table th,
+    .nutrition-table td {
+        padding: 8px 5px;
+    }
+
+    .nutrition-table th:first-child,
+    .nutrition-table td:first-child {
+        width: 54%;
+    }
+
+    .nutrition-table th:nth-child(2),
+    .nutrition-table td:nth-child(2),
+    .nutrition-table th:nth-child(3),
+    .nutrition-table td:nth-child(3) {
+        width: 23%;
+    }
+
+    .nutrition-footer {
+        font-size: 10px;
+    }
+
+    .nutrition-card {
+        margin-top: 25px;
+    }
+
+    .legal-card {
+        padding: 22px 16px;
+    }
+
+}
+
+
+/* =====================================
+   13. TABLETS Y COMPUTADORAS
+===================================== */
 
 @media (min-width: 768px) {
 
@@ -407,7 +848,10 @@ footer {
     }
 
     .section {
-        padding: 100px max(10%, calc((100% - 900px) / 2));
+        padding: 100px max(
+            10%,
+            calc((100% - 900px) / 2)
+        );
     }
 
     .section h2 {
@@ -415,15 +859,83 @@ footer {
     }
 
     .ingredient-grid {
-        gap: 25px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
     }
 
     .ingredient-card {
-        min-height: 250px;
-        padding: 25px;
+        min-height: 230px;
+        padding: 22px;
     }
 
     .nutrition-card {
+        padding: 0;
+    }
+
+    .nutrition-title {
+        font-size: 30px;
+        padding: 20px;
+    }
+
+    .nutrition-serving {
+        font-size: 16px;
+        padding: 16px 24px;
+    }
+
+    .nutrition-table {
+        font-size: 15px;
+    }
+
+    .nutrition-table th {
+        font-size: 16px;
+    }
+
+    .nutrition-table th,
+    .nutrition-table td {
+        padding: 13px 15px;
+    }
+
+    .nutrition-footer {
+        font-size: 13px;
+        padding: 18px;
+    }
+
+    .objective-card {
         padding: 35px;
     }
+
+    .legal-card {
+        padding: 35px;
+    }
+
+    .legal-card h3 {
+        font-size: 14px;
+    }
+
+    .legal-names li,
+    .legal-address {
+        font-size: 15px;
+    }
+
+}
+
+
+/* =====================================
+   14. PANTALLAS GRANDES
+===================================== */
+
+@media (min-width: 1200px) {
+
+    .hero {
+        min-height: 750px;
+    }
+
+    .hero h1 {
+        font-size: 130px;
+    }
+
+    .ingredient-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
 }
